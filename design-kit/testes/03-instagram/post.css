@@ -1,0 +1,13 @@
+@font-face { font-family: "Gloock"; src: url(fonts/Gloock.ttf); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 400; src: url(fonts/Hanken-400.ttf); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 500; src: url(fonts/Hanken-500.ttf); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 600; src: url(fonts/Hanken-600.ttf); }
+:root { --papel:#F3EDE3; --tinta:#1E1712; --cereja:#A8322A; --torra:#6B4A35; --pergaminho:#DCCFBC;
+  --display:"Gloock",Georgia,serif; --texto:"Hanken Grotesk",system-ui,sans-serif; --m: 88px; }
+* { box-sizing:border-box; margin:0; }
+html,body { width:1080px; height:1350px; overflow:hidden; }
+body { font-family:var(--texto); -webkit-font-smoothing:antialiased; }
+.post { position:relative; width:1080px; height:1350px; padding:var(--m); display:flex; flex-direction:column; }
+.label { font:600 22px/1 var(--texto); letter-spacing:.14em; text-transform:uppercase; }
+.top { display:flex; justify-content:space-between; align-items:center; }
+.cta { display:inline-flex; align-items:center; gap:14px; height:72px; padding:0 34px; border-radius:999px; font:600 26px/1 var(--texto); }
